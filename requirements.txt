@@ -1,0 +1,24 @@
+# Core FastAPI and web framework dependencies
+fastapi
+uvicorn
+
+# HTTP client for API requests
+requests
+
+# Environment variable management
+python-dotenv
+
+# MongoDB driver
+pymongo
+
+# Text processing and utilities
+python-multipart
+
+# Development and testing dependencies
+pytest
+pytest-asyncio
+httpx
+
+# Additional compatibility
+typing-extensions
+mistralai
